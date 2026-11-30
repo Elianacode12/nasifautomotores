@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Contactate con Nasif Automotores. Estamos en Aimogasta, La Rioja.">
+
+  <title>Contacto | Nasif Automotores</title>
+
+  <link rel="stylesheet" href="estilos.css">
+  <link rel="stylesheet" href="contacto.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body class="pagina-contacto">
+
+  <!-- ENCABEZADO -->
+  <header class="encabezado">
+
+    <a href="index.html" class="logo">
+      <span class="logo-icono">
+        <img src="imagenes-logo/logon.jpeg" alt="Nasif Automotores">
+      </span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+      <i class="fas fa-bars"></i>
+    </button>
+
+    <nav class="navegacion" id="navegacion">
+      <a href="index.html#inicio">Home</a>
+      <a href="index.html#vehiculos">Vehículos</a>
+      <a href="compramos.html">Compramos tu auto</a>
+      <a href="vende.html">Vendé tu auto</a>
+      <a href="contacto.html" class="activo-contacto">Contacto</a>
+    </nav>
+
+  </header>
+
+  <main>
+
+    <!-- CONTACTO PRINCIPAL -->
+    <section class="contacto-principal" id="datos-contacto">
+
+      <div class="contacto-fondo"></div>
+
+      <div class="contacto-contenido">
+
+        <div class="contacto-informacion">
+
+          <span class="etiqueta-contacto">CONTACTO</span>
+
+          <h1>Estamos en contacto</h1>
+
+          <p class="descripcion-contacto">
+            Cualquier consulta, cualquier inquietud o simplemente
+            para comentarnos algo, tenemos un equipo dispuesto
+            a ayudarte a dar el gran paso.
+            ¡Te esperamos!
+          </p>
+
+          <!-- WHATSAPP -->
+          <a href="https://wa.me/5493827407679"
+             target="_blank"
+             rel="noopener"
+             class="dato-contacto">
+
+            <span class="icono-dato whatsapp">
+              <i class="fab fa-whatsapp"></i>
+            </span>
+
+            <span>
+              <small>WhatsApp</small>
+              <strong>+54 9 3827 407679</strong>
+            </span>
+
+          </a>
+
+          <!-- EMAIL -->
+          <a href="mailto:Info@gmail.com" class="dato-contacto">
+
+            <span class="icono-dato correo">
+              <i class="far fa-envelope"></i>
+            </span>
+
+            <span>
+              <small>Email de contacto</small>
+              <strong>Info@gmail.com</strong>
+            </span>
+
+          </a>
+
+          <!-- REDES -->
+          <div class="redes-contacto">
+
+            <p>Seguinos en redes</p>
+
+            <div class="redes-iconos">
+
+              <a href="https://www.facebook.com/share/1DcM4mXAtA/"
+                 target="_blank"
+                 rel="noopener"
+                 aria-label="Facebook">
+                <i class="fab fa-facebook-f"></i>
+              </a>
+
+              <a href="https://www.instagram.com/nasifautomotores?cnvx=NnhnbmJjM2M1bWQ5"
+                 target="_blank"
+                 rel="noopener"
+                 aria-label="Instagram">
+                <i class="fab fa-instagram"></i>
+              </a>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- FORMULARIO -->
+        <div class="tarjeta-contacto">
+
+          <h2>Envíanos tu mensaje</h2>
+
+          <form id="formContacto">
+
+            <div class="campo-contacto">
+              <label for="nombreContacto">Nombre *</label>
+              <input
+                type="text"
+                id="nombreContacto"
+                placeholder="Tu nombre"
+                required>
+            </div>
+
+            <div class="campo-contacto">
+              <label for="emailContacto">Email *</label>
+              <input
+                type="email"
+                id="emailContacto"
+                placeholder="tuemail@ejemplo.com"
+                required>
+            </div>
+
+            <div class="campo-contacto">
+              <label for="telefonoContacto">Teléfono / Celular *</label>
+              <input
+                type="tel"
+                id="telefonoContacto"
+                placeholder="Ej: 3827 000000"
+                required>
+            </div>
+
+            <div class="campo-contacto">
+              <label for="mensajeContacto">Mensaje *</label>
+              <textarea
+                id="mensajeContacto"
+                rows="5"
+                placeholder="Escribí tu consulta..."
+                required></textarea>
+            </div>
+
+            <button type="submit" class="boton-enviar-contacto">
+              <i class="far fa-paper-plane"></i>
+              Enviar mensaje
+            </button>
+
+          </form>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- SUCURSAL -->
+    <section class="sucursales-contacto">
+
+      <div class="titulo-sucursales">
+        <h2>Nuestra sucursal</h2>
+      </div>
+
+      <article class="tarjeta-sucursal">
+
+        <div class="mapa-sucursal">
+          <iframe
+            src="https://maps.google.com/maps?q=Juan%20Bautista%20Alberdi%20S%2FN%2C%20Aimogasta%2C%20La%20Rioja%2C%20Argentina&t=&z=15&ie=UTF8&iwloc=&output=embed"
+            width="100%"
+            height="350"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Ubicación de Nasif Automotores">
+          </iframe>
+        </div>
+
+        <div class="datos-sucursal">
+
+          <h3>NASIF AUTOMOTORES</h3>
+
+          <p>
+            <i class="fas fa-location-dot"></i>
+            Juan Bautista Alberdi S/N, Aimogasta, La Rioja
+          </p>
+
+          <p>
+            <i class="fas fa-phone"></i>
+            Teléfono: 3827 456576
+          </p>
+
+          <a
+            href="https://www.google.com/maps/search/?api=1&query=Juan+Bautista+Alberdi+S%2FN+Aimogasta+La+Rioja+Argentina"
+            target="_blank"
+            rel="noopener"
+            class="boton-como-llegar">
+            Cómo llegar
+          </a>
+
+        </div>
+
+      </article>
+
+    </section>
+
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer>
+
+    <div class="footer-grid">
+
+      <div>
+        <a href="index.html" class="logo logo-footer">
+          <span class="logo-icono">
+            <img src="imagenes-logo/logon.jpeg" alt="Nasif Automotores">
+          </span>
+        </a>
+
+        <p>Aimogasta - La Rioja</p>
+        <p><i class="fas fa-location-dot"></i> Juan Bautista Alberdi S/N</p>
+
+        <div class="redes">
+          <a href="https://www.instagram.com/nasifautomotores?cnvx=NnhnbmJjM2M1bWQ5" target="_blank" rel="noopener">
+            <i class="fab fa-instagram"></i>
+          </a>
+
+          <a href="https://www.facebook.com/share/1DcM4mXAtA/" target="_blank" rel="noopener">
+            <i class="fab fa-facebook"></i>
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <h3>Contactos</h3>
+        <p><i class="fab fa-whatsapp"></i> WhatsApp: 3827407679</p>
+        <p><i class="fas fa-phone"></i> Oficina: 3827456576</p>
+        <p><i class="fas fa-envelope"></i> Info@gmail.com</p>
+      </div>
+
+      <div>
+        <h3>Horarios de atención</h3>
+        <p>☀️ 09:00 hs - 13:00 hs</p>
+        <p>🌙 18:00 hs - 22:00 hs</p>
+      </div>
+
+    </div>
+
+    <div class="copyright">
+      © 2026 Nasif Automotores. Todos los derechos reservados.
+    </div>
+
+  </footer>
+
+  <!-- WHATSAPP FLOTANTE -->
+  <a class="whatsapp-flotante"
+     href="https://wa.me/5493827407679"
+     target="_blank"
+     rel="noopener"
+     aria-label="WhatsApp">
+
+    <i class="fab fa-whatsapp"></i>
+
+  </a>
+
+  <script src="contacto.js"></script>
+
+</body>
+</html>

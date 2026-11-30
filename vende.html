@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nasif Automotores compra tu vehículo. Cotizá tu auto.">
+  <title>Vendemos tu auto | Nasif Automotores</title>
+
+  <link rel="stylesheet" href="estilos.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body class="pagina-vender">
+
+  <!-- ENCABEZADO -->
+  <header class="header-vender">
+
+    <a href="index.html" class="logo-vender">
+      <img src="imagenes-logo/logon.jpeg" alt="Nasif Automotores">
+    </a>
+
+    <a href="index.html" class="volver-vender">
+      ← Volver al inicio
+    </a>
+
+  </header>
+
+
+  <main>
+
+    <!-- PORTADA -->
+    <section class="portada-vender">
+
+      <div class="contenido-portada-vender">
+
+        <span class="etiqueta-vender">
+          CONSIGNACIÓN
+        </span>
+
+        <h1>Vendé tu auto</h1>
+
+        <p>
+          Vendé tu auto con el respaldo de Nasif Automotores.
+          Nos encargamos de promocionarlo y encontrar al comprador ideal.
+        </p>
+
+        <a href="#formulario-consignacion" class="boton-vender">
+          ¿Cómo trabajamos?
+          <span>⌄</span>
+        </a>
+
+      </div>
+
+    </section>
+
+
+    <!-- FORMULARIO DE CONSIGNACIÓN -->
+    <section
+      class="seccion-formulario-vender"
+      id="formulario-consignacion"
+    >
+
+      <form class="formulario-vender" id="formConsignacion">
+
+        <h2>Consigná tu auto</h2>
+
+        <p class="subtitulo-form-vender">
+          Dejanos los datos de tu auto y nos comunicamos con vos
+          para coordinar la venta.
+        </p>
+
+
+        <!-- NOMBRE -->
+        <div class="campo-vender">
+
+          <label for="nombreVender">Nombre *</label>
+
+          <input
+            type="text"
+            id="nombreVender"
+            placeholder="Juan Pérez"
+            required
+          >
+
+        </div>
+
+
+        <!-- WHATSAPP -->
+        <div class="campo-vender">
+
+          <label for="whatsappVender">WhatsApp *</label>
+
+          <input
+            type="tel"
+            id="whatsappVender"
+            placeholder="380 455-5555"
+            required
+          >
+
+        </div>
+
+
+        <!-- EMAIL -->
+        <div class="campo-vender">
+
+          <label for="emailVender">Email</label>
+
+          <input
+            type="email"
+            id="emailVender"
+            placeholder="juan@tuemail.com"
+          >
+
+        </div>
+
+
+        <!-- LOCALIDAD -->
+        <div class="campo-vender">
+
+          <label for="localidadVender">¿De dónde sos?</label>
+
+          <input
+            type="text"
+            id="localidadVender"
+            placeholder="Aimogasta"
+          >
+
+        </div>
+
+
+        <!-- MARCA -->
+        <div class="campo-vender">
+
+          <label for="marcaVender">Marca *</label>
+
+          <input
+            type="text"
+            id="marcaVender"
+            placeholder="Toyota"
+            required
+          >
+
+        </div>
+
+
+        <!-- MODELO -->
+        <div class="campo-vender">
+
+          <label for="modeloVender">Modelo y versión *</label>
+
+          <input
+            type="text"
+            id="modeloVender"
+            placeholder="Corolla XEi"
+            required
+          >
+
+        </div>
+
+
+        <!-- AÑO -->
+        <div class="campo-vender">
+
+          <label for="anioVender">Año *</label>
+
+          <input
+            type="number"
+            id="anioVender"
+            placeholder="2020"
+            min="1900"
+            max="2099"
+            required
+          >
+
+        </div>
+
+
+        <!-- KILOMETRAJE -->
+        <div class="campo-vender">
+
+          <label for="kmVender">Kilometraje</label>
+
+          <input
+            type="number"
+            id="kmVender"
+            placeholder="60.000"
+            min="0"
+          >
+
+        </div>
+
+
+        <!-- MENSAJE -->
+        <div class="campo-vender">
+
+          <label for="mensajeVender">Mensaje</label>
+
+          <textarea
+            id="mensajeVender"
+            placeholder="Contanos el estado del auto, si tiene detalles, etc."
+          ></textarea>
+
+        </div>
+
+
+        <!-- BOTÓN ENVIAR -->
+        <button type="submit" class="enviar-vender">
+          Enviar →
+        </button>
+
+        <p class="respuesta-vender">
+          Te respondemos por WhatsApp para coordinar la venta.
+        </p>
+
+      </form>
+
+    </section>
+
+
+    <!-- BENEFICIOS -->
+    <section class="beneficios-vender">
+
+      <h2>
+        Vendemos tu auto con las mejores herramientas del mercado
+      </h2>
+
+      <div class="tarjetas-vender">
+
+
+        <!-- MÁXIMA EXPOSICIÓN -->
+        <article class="tarjeta-vender">
+
+          <div class="icono-vender">📣</div>
+
+          <h3>Máxima exposición</h3>
+
+          <p>
+            Invertimos en publicidad en redes sociales sobre tu
+            vehículo para que tenga más visibilidad y consultas.
+          </p>
+
+        </article>
+
+
+        <!-- MERCADO LIBRE -->
+        <article class="tarjeta-vender">
+
+          <div class="icono-vender">🏪</div>
+
+          <h3>Mercado Libre</h3>
+
+          <p>
+            Publicamos tu vehículo para ampliar su alcance y
+            mejorar sus posibilidades de venta.
+          </p>
+
+        </article>
+
+
+        <!-- DEMANDA -->
+        <article class="tarjeta-vender">
+
+          <div class="icono-vender">🤝</div>
+
+          <h3>Demanda al instante</h3>
+
+          <p>
+            Contamos con una red de potenciales compradores
+            interesados en encontrar su próximo vehículo.
+          </p>
+
+        </article>
+
+
+        <!-- TRANSFERENCIA -->
+        <article class="tarjeta-vender">
+
+          <div class="icono-vender">🛡️</div>
+
+          <h3>Transferencia segura</h3>
+
+          <p>
+            Te acompañamos durante el proceso de venta y
+            coordinamos la documentación para una operación segura.
+          </p>
+
+        </article>
+
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- PIE DE PÁGINA -->
+  <footer id="contacto">
+    <div class="footer-grid">
+
+      <div>
+        <a href="index.html" class="logo logo-footer">
+          <img src="imagenes-logo/logon.jpeg" alt="Nasif Automotores">
+        </a>
+        <p>Aimogasta - La Rioja</p>
+        <p><i class="fas fa-location-dot"></i> Juan Bautista Alberdi S/N</p>
+      </div>
+
+      <div>
+        <h3>Contactos</h3>
+        <p><i class="fab fa-whatsapp"></i> WhatsApp: 3827407679</p>
+        <p><i class="fas fa-phone"></i> Oficina: 3827456576</p>
+        <p><i class="fas fa-envelope"></i> Info@gmail.com</p>
+      </div>
+
+      <div>
+        <h3>Horarios de atención</h3>
+        <p>☀️ 09:00 hs - 13:00 hs</p>
+        <p>🌙 18:00 hs - 22:00 hs</p>
+      </div>
+
+    </div>
+
+    <div class="copyright">
+      © 2026 Nasif Automotores. Todos los derechos reservados.
+    </div>
+  </footer>
+
+
+  <!-- JAVASCRIPT -->
+  <a class="whatsapp-flotante" href="https://wa.me/5493827407679"
+     target="_blank" rel="noopener" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="compramos.js"></script>
+
+</body>
+</html>

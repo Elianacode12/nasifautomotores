@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nasif Automotores. Autos y motos con financiación en Aimogasta, La Rioja.">
+  <title>Nasif Automotores | Tu próximo vehículo</title>
+
+  <link rel="stylesheet" href="estilos.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- ENCABEZADO -->
+  <header class="encabezado">
+    <a href="index.html" class="logo">
+      <span class="logo-icono"> <img src="imagenes-logo/logon.jpeg" alt=""></span>
+      
+    </a>
+
+    <nav class="navegacion" id="navegacion">
+     <a href="#inicio">Home</a>
+     <a href="#vehiculos">Vehículos</a>
+     <a href="compramos.html">Compramos tu auto</a>
+     <a href="vende.html">Vendé tu auto</a>
+     <a href="contacto.html">Contacto</a>
+   </nav>
+  </header>
+
+  <main>
+
+    <!-- PORTADA -->
+    <section class="portada" id="inicio">
+      <div class="portada-contenido">
+        <span class="etiqueta">NASIF AUTOMOTORES</span>
+
+        <h1>EL AUTO QUE SOÑAS<br>
+          <span>ESTA A TU ALCANCE</span>
+        </h1>
+
+        <p>
+          Descubri todas las oportunidades para llegar al vehiculo que siempre quisiste, con financiacion a tu alcance.
+        </p>
+
+        <div class="beneficios">
+          <span><i class="fas fa-check-circle"></i> Financiación para todos</span>
+          <span><i class="fas fa-check-circle"></i> Cuotas fijas en pesos</span>
+          <span><i class="fas fa-check-circle"></i> Abierto todos los días</span>
+        </div>
+
+        <a href="#vehiculos" class="boton-rojo">VER VEHÍCULOS <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </section>
+
+    <!-- VEHÍCULOS -->
+    <section class="seccion vehiculos" id="vehiculos">
+      <div class="titulo-seccion">
+        <span>ENCONTRÁ TU PRÓXIMO VEHÍCULO</span>
+        <h2>Nuestros <strong>vehículos</strong></h2>
+        <p>
+          En Nasif Automotores encontrás todas las marcas,
+          la mayor variedad de modelos y la mejor financiación
+          para ese auto o moto que tanto querés.
+        </p>
+      </div>
+
+      <div class="filtros-vehiculos">
+        <button class="filtro activo" data-filtro="todos">Todos</button>
+        <button class="filtro" data-filtro="auto">Autos</button>
+        <button class="filtro" data-filtro="moto">Motos</button>
+      </div>
+
+      <div class="catalogo" id="catalogo">
+        <!-- Los vehículos se cargarán desde vehiculos.js -->
+      </div>
+    </section>
+
+    <!-- POR QUÉ ELEGIRNOS -->
+    <section class="seccion razones">
+      <div class="titulo-seccion">
+        <span>NUESTRO COMPROMISO</span>
+        <h2>¿Por qué <strong>elegirnos?</strong></h2>
+      </div>
+
+      <div class="razones-grid">
+        <article>
+          <i class="fas fa-hand-holding-dollar"></i>
+          <h3>Financiación</h3>
+          <p>Opciones de financiación para ayudarte a llegar a tu vehículo.</p>
+        </article>
+
+        <article>
+          <i class="fas fa-car"></i>
+          <h3>Variedad</h3>
+          <p>Autos y motos de diferentes marcas y modelos.</p>
+        </article>
+
+        <article>
+          <i class="fas fa-handshake"></i>
+          <h3>Atención personalizada</h3>
+          <p>Te acompañamos para encontrar el vehículo ideal.</p>
+        </article>
+      </div>
+    </section>
+
+
+  <!-- TRES PASOS -->
+  <div class="pasos-compramos">
+    <div class="titulo-pasos">
+      <h2>Compramos tu auto en<br>3 simples pasos</h2>
+    </div>
+
+    <div class="pasos-grid">
+
+      <article class="paso-card">
+        <strong>01</strong>
+        <div class="paso-icono verde">
+          <i class="far fa-clock"></i>
+        </div>
+        <h3>Coordinamos una visita</h3>
+        <p>Coordinamos una visita para hacer un chequeo integral del vehículo.</p>
+      </article>
+
+      <article class="paso-card">
+        <strong>02</strong>
+        <div class="paso-icono naranja">
+          <i class="far fa-file-alt"></i>
+        </div>
+        <h3>Acordamos un valor de compra</h3>
+        <p>Acordamos un valor de compra y, si estás de acuerdo, seguimos con la operación.</p>
+      </article>
+
+      <article class="paso-card">
+        <strong>03</strong>
+        <div class="paso-icono verde">
+          <i class="fas fa-shield-alt"></i>
+        </div>
+        <h3>Gestión de cobranza y papeles segura</h3>
+        <p>Nos encargamos de todos los trámites en nuestra gestoría y liquidamos el pago de forma segura.</p>
+      </article>
+
+    </div>
+  </div>
+
+</section>
+
+    <!-- BENEFICIOS ADICIONALES -->
+<section class="beneficios-extra" id="dueno-vende">
+
+  <div class="beneficios-grid">
+
+    <!-- DUEÑO VENDE -->
+    <article class="beneficio-card">
+      <div class="beneficio-icono naranja">
+        <i class="fas fa-car"></i>
+      </div>
+
+      <h3>Dueño vende</h3>
+
+      <p>
+        Traés tu auto, lo dejás 40 días y lo ponemos en una
+        inmensa red de ventas. Seguro lo vendemos
+        <strong>antes.</strong> Y si no lo vendemos,
+        <strong>te lo compramos.</strong>
+      </p>
+
+      <a href="https://wa.me/5493827407679?text=Hola%2C%20quiero%20vender%20mi%20auto"
+         target="_blank" class="enlace-beneficio">
+        Quiero vender mi auto <i class="fas fa-arrow-right"></i>
+      </a>
+    </article>
+
+    <!-- CRÉDITO PARA TODOS -->
+    <article class="beneficio-card">
+      <div class="beneficio-icono verde">
+        <i class="fas fa-check"></i>
+      </div>
+
+      <h3>Crédito para todos</h3>
+
+      <p>
+        Somos los únicos que damos financiación a todos por igual.
+        Estés o no en el Veraz, acá podés pagar tu auto en
+        <strong>cuotas fijas y en pesos.</strong>
+      </p>
+
+      <a href="https://wa.me/5493827407679?text=Hola%2C%20quiero%20informacion%20sobre%20financiacion"
+         target="_blank" class="enlace-beneficio">
+        Más información <i class="fas fa-arrow-right"></i>
+      </a>
+    </article>
+
+    <!-- TODO EN UN SOLO LUGAR -->
+    <article class="beneficio-card">
+      <div class="beneficio-icono naranja">
+        <i class="fas fa-chevron-right"></i>
+      </div>
+
+      <h3>Todo en un solo lugar</h3>
+
+      <p>
+        Además de un gran outlet con autos de todo tipo,
+        seleccionados para Uber, tenés
+        <strong>taller, seguro y gestoría</strong>,
+        todo en Nasif Automotores.
+      </p>
+
+      <a href="https://wa.me/5493827407679?text=Hola%2C%20quiero%20mas%20informacion%20sobre%20sus%20servicios"
+         target="_blank" class="enlace-beneficio">
+        Más información <i class="fas fa-arrow-right"></i>
+      </a>
+    </article>
+
+  </div>
+
+</section>
+
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer id="contacto">
+    <div class="footer-grid">
+
+      <div>
+        <a href="#inicio" class="logo logo-footer">
+          <span class="logo-icono"> <img src="imagenes-logo/logon.jpeg" alt=""></span>
+        </a>
+        <p>Aimogasta - La Rioja</p>
+        <p><i class="fas fa-location-dot"></i> Juan Bautista Alberdi S/N</p>
+        <div class="redes">
+          <a href="https://www.instagram.com/nasifautomotores?cnvx=NnhnbmJjM2M1bWQ5" target="_blank" rel="noopener">
+             <i class="fab fa-instagram"></i> 
+          </a>
+          <a href="https://www.facebook.com/share/1DcM4mXAtA/" target="_blank" rel="noopener" aria-label="Facebook">
+            <i class="fab fa-facebook"></i>
+            </a>
+        </div>
+      </div>
+
+      <div>
+        <h3>Contactos</h3>
+        <p><i class="fab fa-whatsapp"></i> WhatsApp: 3827407679</p>
+        <p><i class="fas fa-phone"></i> Oficina: 3827456576</p>
+        <p><i class="fas fa-envelope"></i> Info@gmail.com</p>
+      </div>
+
+      <div>
+        <h3>Horarios de atención</h3>
+        <p>☀️ 09:00 hs - 13:00 hs</p>
+        <p>🌙 18:00 hs - 22:00 hs</p>
+      </div>
+
+    </div>
+
+    <div class="copyright">
+      © 2026 Nasif Automotores. Todos los derechos reservados.
+    </div>
+  </footer>
+
+  <a class="whatsapp-flotante" href="https://wa.me/5493827407679" target="_blank" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="vehiculo.js"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>

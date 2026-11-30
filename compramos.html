@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nasif Automotores compra tu vehículo. Cotizá tu auto.">
+  <title>Compramos tu auto | Nasif Automotores</title>
+
+  <link rel="stylesheet" href="estilos.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+  <header class="encabezado">
+    <a href="index.html" class="logo">
+      <span class="logo-icono">
+        <img src="imagenes-logo/logon.jpeg" alt="Nasif Automotores">
+      </span>
+    </a>
+
+    <a href="index.html" class="volver-inicio">
+      <i class="fas fa-arrow-left"></i> Volver al inicio
+    </a>
+  </header>
+
+  <main>
+
+    <section class="compramos-auto">
+
+      <div class="compramos-portada">
+        <span>COMPRA INMEDIATA</span>
+        <h1>Compramos<br>tu auto</h1>
+        <p>Cotizamos tu auto y te pagamos al instante, en el estado en que esté.</p>
+
+        <a href="#formulario-tasacion" class="boton-como-funciona">
+          ¿Cómo funciona? <i class="fas fa-chevron-down"></i>
+        </a>
+      </div>
+
+      <div class="formulario-tasacion" id="formulario-tasacion">
+        <h2>Cotizá tu auto al instante</h2>
+        <p>Completá el formulario oficial de tasación para recibir una oferta.</p>
+
+        <form id="formCotizacion">
+
+          <label for="nombreTasacion">Nombre *</label>
+          <input type="text" id="nombreTasacion" placeholder="Juan Pérez" required>
+
+          <label for="whatsappTasacion">WhatsApp *</label>
+          <input type="tel" id="whatsappTasacion" placeholder="11 5555-5555" required>
+
+          <label for="emailTasacion">Email</label>
+          <input type="email" id="emailTasacion" placeholder="juan@email.com">
+
+          <label for="localidadTasacion">¿De dónde sos?</label>
+          <input type="text" id="localidadTasacion" placeholder="Aimogasta">
+
+          <label for="marcaTasacion">Marca *</label>
+          <input type="text" id="marcaTasacion" placeholder="Toyota" required>
+
+          <label for="modeloTasacion">Modelo y versión *</label>
+          <input type="text" id="modeloTasacion" placeholder="Corolla XEi" required>
+
+          <label for="anioTasacion">Año *</label>
+          <input type="number" id="anioTasacion" placeholder="2020" min="1900" required>
+
+          <label for="kmTasacion">Kilometraje</label>
+          <input type="text" id="kmTasacion" placeholder="60.000">
+
+          <label for="mensajeTasacion">Mensaje</label>
+          <textarea id="mensajeTasacion" rows="4"
+            placeholder="Contanos el estado del auto, si tiene detalles, etc."></textarea>
+
+          <button type="submit" class="boton-cotizar">
+            Cotizar mi auto <i class="fas fa-arrow-right"></i>
+          </button>
+
+        </form>
+
+        <p class="respuesta-tasacion">Te respondemos por WhatsApp.</p>
+      </div>
+
+      <div class="pasos-compramos" id="pasos">
+        <div class="titulo-pasos">
+          <h2>Compramos tu auto en<br>3 simples pasos</h2>
+        </div>
+
+        <div class="pasos-grid">
+
+          <article class="paso-card">
+            <strong>01</strong>
+            <div class="paso-icono verde">
+              <i class="far fa-clock"></i>
+            </div>
+            <h3>Coordinamos una visita</h3>
+            <p>Coordinamos una visita para hacer un chequeo integral del vehículo.</p>
+          </article>
+
+          <article class="paso-card">
+            <strong>02</strong>
+            <div class="paso-icono naranja">
+              <i class="far fa-file-alt"></i>
+            </div>
+            <h3>Acordamos un valor de compra</h3>
+            <p>Acordamos un valor de compra y, si estás de acuerdo, seguimos con la operación.</p>
+          </article>
+
+          <article class="paso-card">
+            <strong>03</strong>
+            <div class="paso-icono verde">
+              <i class="fas fa-shield-alt"></i>
+            </div>
+            <h3>Gestión de cobranza y papeles segura</h3>
+            <p>Nos encargamos de todos los trámites en nuestra gestoría y liquidamos el pago de forma segura.</p>
+          </article>
+
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer id="contacto">
+    <div class="footer-grid">
+
+      <div>
+        <a href="index.html" class="logo logo-footer">
+          <img src="imagenes-logo/logon.jpeg" alt="Nasif Automotores">
+        </a>
+        <p>Aimogasta - La Rioja</p>
+        <p><i class="fas fa-location-dot"></i> Juan Bautista Alberdi S/N</p>
+      </div>
+
+      <div>
+        <h3>Contactos</h3>
+        <p><i class="fab fa-whatsapp"></i> WhatsApp: 3827407679</p>
+        <p><i class="fas fa-phone"></i> Oficina: 3827456576</p>
+        <p><i class="fas fa-envelope"></i> Info@gmail.com</p>
+      </div>
+
+      <div>
+        <h3>Horarios de atención</h3>
+        <p>☀️ 09:00 hs - 13:00 hs</p>
+        <p>🌙 18:00 hs - 22:00 hs</p>
+      </div>
+
+    </div>
+
+    <div class="copyright">
+      © 2026 Nasif Automotores. Todos los derechos reservados.
+    </div>
+  </footer>
+
+  <a class="whatsapp-flotante" href="https://wa.me/5493827407679"
+     target="_blank" rel="noopener" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="compramos.js"></script>
+
+</body>
+</html>

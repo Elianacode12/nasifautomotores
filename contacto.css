@@ -1,0 +1,450 @@
+/* =========================================
+   CONTACTO - NASIF AUTOMOTORES
+========================================= */
+
+.pagina-contacto {
+  background: #080808;
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* ENCABEZADO */
+
+.pagina-contacto .encabezado {
+  position: sticky;
+  top: 0;
+  z-index: 500;
+}
+
+.pagina-contacto .activo-contacto {
+  color: #e36b32;
+}
+
+/* SECCION PRINCIPAL */
+
+.contacto-principal {
+  position: relative;
+  overflow: hidden;
+  padding: 100px 5% 85px;
+  background: #0c0d18;
+}
+
+.contacto-fondo {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      rgba(8, 8, 14, .90),
+      rgba(8, 8, 14, .88)
+    ),
+    url("imagenes-logo/portada.jpeg")
+    center/cover no-repeat;
+}
+
+.contacto-contenido {
+  position: relative;
+  z-index: 1;
+  max-width: 1250px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 65px;
+}
+
+/* INFORMACION */
+
+.etiqueta-contacto {
+  display: block;
+  color: #e36b32;
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  margin-bottom: 45px;
+}
+
+.contacto-informacion h1 {
+  color: white;
+  font-size: clamp(38px, 5vw, 55px);
+  font-weight: 900;
+  line-height: 1.2;
+  margin-bottom: 40px;
+}
+
+.descripcion-contacto {
+  color: #c2c2c9;
+  font-size: 19px;
+  line-height: 1.9;
+  margin-bottom: 50px;
+}
+
+/* DATOS */
+
+.dato-contacto {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 25px;
+  color: white;
+  transition: .3s;
+}
+
+.dato-contacto:hover {
+  transform: translateX(5px);
+}
+
+.icono-dato {
+  flex-shrink: 0;
+  width: 68px;
+  height: 68px;
+  border-radius: 17px;
+  display: grid;
+  place-items: center;
+  font-size: 32px;
+}
+
+.icono-dato.whatsapp {
+  color: #269b66;
+  background: #e8f5ef;
+}
+
+.icono-dato.correo {
+  color: #df713c;
+  background: #fff0e9;
+}
+
+.dato-contacto span:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.dato-contacto small {
+  color: #999;
+  font-size: 16px;
+}
+
+.dato-contacto strong {
+  color: white;
+  font-size: 19px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+/* REDES */
+
+.redes-contacto {
+  margin-top: 75px;
+}
+
+.redes-contacto p {
+  color: #999;
+  font-size: 17px;
+  margin-bottom: 30px;
+}
+
+.redes-iconos {
+  display: flex;
+  gap: 30px;
+}
+
+.redes-iconos a {
+  color: #ddd;
+  font-size: 29px;
+  transition: .3s;
+}
+
+.redes-iconos a:hover {
+  color: #e36b32;
+  transform: translateY(-4px);
+}
+
+/* FORMULARIO */
+
+.tarjeta-contacto {
+  background: white;
+  padding: 45px;
+  border-radius: 25px;
+  box-shadow: 0 15px 45px rgba(0,0,0,.20);
+}
+
+.tarjeta-contacto h2 {
+  color: #111;
+  font-size: 30px;
+  font-weight: 800;
+  margin-bottom: 45px;
+}
+
+.campo-contacto {
+  margin-bottom: 25px;
+}
+
+.campo-contacto label {
+  display: block;
+  color: #222;
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.campo-contacto input,
+.campo-contacto textarea {
+  width: 100%;
+  padding: 20px;
+  border: 1px solid #dedede;
+  border-radius: 15px;
+  outline: none;
+  background: white;
+  font-family: inherit;
+  font-size: 16px;
+  color: #333;
+  transition: .3s;
+}
+
+.campo-contacto input:focus,
+.campo-contacto textarea:focus {
+  border-color: #e36b32;
+  box-shadow: 0 0 0 3px rgba(227,107,50,.10);
+}
+
+.campo-contacto input::placeholder,
+.campo-contacto textarea::placeholder {
+  color: #aaa;
+}
+
+.campo-contacto textarea {
+  resize: vertical;
+  min-height: 170px;
+}
+
+/* BOTON ENVIAR */
+
+.boton-enviar-contacto {
+  width: 100%;
+  padding: 22px;
+  border: none;
+  border-radius: 15px;
+  background: linear-gradient(90deg, #e36b32, #ef612b);
+  color: white;
+  font-family: inherit;
+  font-size: 20px;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 7px 15px rgba(227,107,50,.20);
+  transition: .3s;
+}
+
+.boton-enviar-contacto:hover {
+  background: #c65323;
+  transform: translateY(-3px);
+}
+
+.boton-enviar-contacto i {
+  margin-right: 10px;
+}
+
+/* SUCURSALES */
+
+.sucursales-contacto {
+  background: #f5f5f5;
+  padding: 90px 5%;
+}
+
+.titulo-sucursales {
+  text-align: center;
+  margin-bottom: 65px;
+}
+
+.titulo-sucursales h2 {
+  color: #111;
+  font-size: clamp(32px, 5vw, 45px);
+  font-weight: 900;
+}
+
+.tarjeta-sucursal {
+  max-width: 900px;
+  margin: auto;
+  background: white;
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0,0,0,.08);
+}
+
+.mapa-sucursal iframe {
+  display: block;
+  width: 100%;
+  height: 350px;
+}
+
+.datos-sucursal {
+  padding: 40px;
+}
+
+.datos-sucursal h3 {
+  color: #111;
+  font-size: 27px;
+  font-weight: 900;
+  margin-bottom: 25px;
+}
+
+.datos-sucursal p {
+  color: #777;
+  font-size: 17px;
+  margin: 18px 0;
+  line-height: 1.7;
+}
+
+.datos-sucursal p i {
+  color: #df713c;
+  margin-right: 12px;
+}
+
+.boton-como-llegar {
+  display: block;
+  margin-top: 35px;
+  padding: 17px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  color: #111;
+  font-size: 17px;
+  font-weight: 800;
+  text-align: center;
+  transition: .3s;
+}
+
+.boton-como-llegar:hover {
+  background: #e36b32;
+  color: white;
+  border-color: #e36b32;
+}
+
+/* =========================================
+   CELULARES Y TABLETS
+========================================= */
+
+@media(max-width: 850px) {
+
+  .contacto-principal {
+    padding: 75px 5%;
+  }
+
+  .contacto-contenido {
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+
+  .contacto-informacion h1 {
+    font-size: 43px;
+  }
+
+  .descripcion-contacto {
+    font-size: 18px;
+  }
+
+  .tarjeta-contacto {
+    padding: 35px;
+  }
+
+}
+
+@media(max-width: 550px) {
+
+  .contacto-principal {
+    padding: 65px 4% 70px;
+  }
+
+  .contacto-contenido {
+    gap: 55px;
+  }
+
+  .etiqueta-contacto {
+    font-size: 15px;
+    margin-bottom: 40px;
+  }
+
+  .contacto-informacion h1 {
+    font-size: 37px;
+    margin-bottom: 35px;
+  }
+
+  .descripcion-contacto {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 40px;
+  }
+
+  .icono-dato {
+    width: 60px;
+    height: 60px;
+    font-size: 28px;
+  }
+
+  .dato-contacto {
+    gap: 15px;
+  }
+
+  .dato-contacto small {
+    font-size: 14px;
+  }
+
+  .dato-contacto strong {
+    font-size: 15px;
+  }
+
+  .redes-contacto {
+    margin-top: 60px;
+  }
+
+  .tarjeta-contacto {
+    padding: 30px 22px;
+    border-radius: 22px;
+  }
+
+  .tarjeta-contacto h2 {
+    font-size: 25px;
+    margin-bottom: 35px;
+  }
+
+  .campo-contacto label {
+    font-size: 15px;
+  }
+
+  .campo-contacto input,
+  .campo-contacto textarea {
+    padding: 19px;
+    font-size: 15px;
+  }
+
+  .boton-enviar-contacto {
+    padding: 20px 10px;
+    font-size: 17px;
+  }
+
+  .sucursales-contacto {
+    padding: 65px 5%;
+  }
+
+  .titulo-sucursales {
+    margin-bottom: 45px;
+  }
+
+  .titulo-sucursales h2 {
+    font-size: 32px;
+  }
+
+  .mapa-sucursal iframe {
+    height: 300px;
+  }
+
+  .datos-sucursal {
+    padding: 28px 22px;
+  }
+
+  .datos-sucursal h3 {
+    font-size: 23px;
+  }
+
+  .datos-sucursal p {
+    font-size: 15px;
+  }
+
+}

@@ -1,0 +1,311 @@
+/* CONTENEDOR GENERAL */
+.detalle-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 25px 20px 50px;
+}
+
+/* VOLVER AL CATÁLOGO */
+.volver-catalogo {
+  display: inline-block;
+  margin-bottom: 30px;
+  color: #555;
+  font-size: 20px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* GALERÍA */
+.galeria-detalle {
+  margin-bottom: 30px;
+}
+
+.titulo-galeria {
+  font-size: 25px;
+  margin: 0 0 18px;
+}
+
+.imagen-principal {
+  position: relative;
+  width: 100%;
+  height: 520px;
+  background: #f5f5f5;
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+.imagen-principal img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.flecha {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  border-radius: 50%;
+  width: 55px;
+  height: 55px;
+  font-size: 35px;
+  background: white;
+  cursor: pointer;
+  z-index: 2;
+}
+
+.flecha.anterior {
+  left: 20px;
+}
+
+.flecha.siguiente {
+  right: 20px;
+}
+
+.contador-imagenes {
+  position: absolute;
+  bottom: 18px;
+  left: 20px;
+  background: #111;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 25px;
+}
+
+/* MINIATURAS */
+.miniaturas {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  padding: 15px 0;
+}
+
+.miniaturas img {
+  width: 150px;
+  height: 105px;
+  object-fit: cover;
+  border-radius: 12px;
+  cursor: pointer;
+  opacity: .65;
+  border: 3px solid transparent;
+  flex-shrink: 0;
+}
+
+.miniaturas img.activa {
+  opacity: 1;
+  border-color: #e3262e;
+}
+
+/* FINANCIACIÓN */
+.financiacion-detalle {
+  margin: 25px 0 55px;
+}
+
+.financiacion-detalle a {
+  display: block;
+  text-align: center;
+  padding: 20px;
+  border: 2px solid #ddd;
+  border-radius: 14px;
+  color: #222;
+  font-size: 22px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* DESCRIPCIÓN */
+.descripcion-detalle h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.descripcion-detalle div {
+  font-size: 19px;
+  line-height: 1.8;
+  white-space: pre-line;
+}
+
+/* CELULARES */
+@media (max-width: 600px) {
+  .detalle-container {
+    padding: 20px 15px 40px;
+  }
+
+  .titulo-galeria {
+    font-size: 21px;
+  }
+
+  .imagen-principal {
+    height: 300px;
+  }
+
+  .miniaturas img {
+    width: 110px;
+    height: 85px;
+  }
+
+  .financiacion-detalle a {
+    font-size: 18px;
+    padding: 17px;
+  }
+
+  .descripcion-detalle h2 {
+    font-size: 25px;
+  }
+
+  .descripcion-detalle div {
+    font-size: 17px;
+  }
+}
+/* BOTÓN CONSULTAR FINANCIACIÓN */
+.financiacion-detalle button {
+  width: 100%;
+  padding: 19px;
+  background: white;
+  border: 2px solid #e1e1e1;
+  border-radius: 14px;
+  font-size: 21px;
+  font-weight: 700;
+  color: #222;
+  cursor: pointer;
+}
+
+/* FONDO OSCURO */
+.modal-financiacion {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, .80);
+  z-index: 9999;
+  align-items: center;
+  justify-content: center;
+  padding: 15px;
+}
+
+.modal-financiacion.activa {
+  display: flex;
+}
+
+/* VENTANA */
+.financiacion-contenido {
+  position: relative;
+  background: white;
+  width: 100%;
+  max-width: 690px;
+  padding: 42px;
+  border-radius: 24px;
+  box-sizing: border-box;
+}
+
+.financiacion-contenido h2 {
+  font-size: 30px;
+  margin: 0 0 38px;
+  color: #111;
+}
+
+.cerrar-financiacion {
+  position: absolute;
+  top: 20px;
+  right: 22px;
+  border: none;
+  background: transparent;
+  font-size: 32px;
+  color: #666;
+  cursor: pointer;
+}
+
+.resumen-financiacion {
+  font-size: 19px;
+  line-height: 1.6;
+  color: #777;
+  margin-bottom: 35px;
+}
+
+.financiacion-contenido label {
+  display: block;
+  font-size: 19px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+#nombreConsulta {
+  width: 100%;
+  height: 65px;
+  padding: 12px 16px;
+  box-sizing: border-box;
+  border: 2px solid #ddd;
+  border-radius: 15px;
+  font-size: 19px;
+  margin-bottom: 28px;
+  outline-color: #e77b4b;
+}
+
+.pregunta-usado {
+  margin-bottom: 15px !important;
+}
+
+.opciones-usado {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.opcion-usado {
+  flex: 1;
+  padding: 17px;
+  border: 1px solid #ddd;
+  border-radius: 16px;
+  background: white;
+  color: #666;
+  font-size: 21px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.opcion-usado.seleccionado {
+  border: 2px solid #24965d;
+  background: #e8f6ee;
+  color: #24965d;
+}
+
+/* ENVIAR WHATSAPP */
+#enviarFinanciacion {
+  width: 100%;
+  padding: 20px;
+  border: none;
+  border-radius: 15px;
+  background: #24965d;
+  color: white;
+  font-size: 21px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+#enviarFinanciacion:hover {
+  background: #197b4b;
+}
+
+/* CELULARES */
+@media (max-width: 600px) {
+  .financiacion-contenido {
+    padding: 42px 25px;
+    border-radius: 22px;
+  }
+
+  .financiacion-contenido h2 {
+    font-size: 25px;
+    margin-bottom: 35px;
+  }
+
+  .resumen-financiacion {
+    font-size: 17px;
+  }
+
+  .financiacion-contenido label {
+    font-size: 17px;
+  }
+
+  #enviarFinanciacion {
+    font-size: 18px;
+  }
+}

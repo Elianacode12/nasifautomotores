@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Detalle del vehículo | Nasif Automotores</title>
+
+  <link rel="stylesheet" href="estilos.css">
+  <link rel="stylesheet" href="detalle.css">
+</head>
+
+<body>
+
+  <header class="encabezado">
+    <a href="index.html" class="logo">
+      <img src="imagenes-logo/logon.jpeg" alt="Nasif Automotores">
+    </a>
+
+    <a href="index.html" class="volver-inicio">☰</a>
+  </header>
+
+  <main class="detalle-container">
+
+    <!-- 1. VOLVER AL CATÁLOGO -->
+    <a href="index.html#vehiculos" class="volver-catalogo">
+      ← Volver al catálogo
+    </a>
+
+    <!-- 2. GALERÍA DE IMÁGENES -->
+    <section class="galeria-detalle">
+
+      <h2 class="titulo-galeria">Ver más imágenes del auto</h2>
+
+      <div class="imagen-principal">
+        <button class="flecha anterior" id="anterior">‹</button>
+
+        <img id="imagenPrincipal" src="" alt="Vehículo">
+
+        <button class="flecha siguiente" id="siguiente">›</button>
+
+        <span class="contador-imagenes" id="contadorImagenes"></span>
+      </div>
+
+      <div class="miniaturas" id="miniaturas"></div>
+
+    </section>
+
+    <!-- 3. CONSULTAR FINANCIACIÓN -->
+    <section class="financiacion-detalle">
+  <button id="botonFinanciacion" type="button">
+    Consultar financiación
+  </button>
+</section>
+
+<!-- VENTANA DE FINANCIACIÓN -->
+<div class="modal-financiacion" id="modalFinanciacion">
+
+  <div class="financiacion-contenido">
+
+    <button class="cerrar-financiacion" id="cerrarFinanciacion" type="button">
+      &times;
+    </button>
+
+    <h2>Consultar financiación</h2>
+
+    <p class="resumen-financiacion" id="resumenFinanciacion"></p>
+
+    <label for="nombreConsulta">Tu nombre</label>
+
+    <input
+      type="text"
+      id="nombreConsulta"
+      autocomplete="name"
+      placeholder="Escribí tu nombre"
+    >
+
+    <label class="pregunta-usado">¿Entregás un usado?</label>
+
+    <div class="opciones-usado">
+      <button type="button" class="opcion-usado" data-valor="Sí">Sí</button>
+      <button type="button" class="opcion-usado" data-valor="No">No</button>
+    </div>
+
+    <button id="enviarFinanciacion" type="button">
+      <i class="fab fa-whatsapp"></i>
+      Enviar por WhatsApp
+    </button>
+
+  </div>
+
+</div>
+
+    <!-- 4. DESCRIPCIÓN -->
+    <section class="descripcion-detalle">
+      <h2>Descripción</h2>
+      <div id="descripcionVehiculo"></div>
+    </section>
+
+  </main>
+
+  <script src="vehiculo.js"></script>
+  <script src="detalle.js"></script>
+
+</body>
+</html>
